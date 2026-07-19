@@ -1,0 +1,154 @@
+!DOCTYPE html>
+<html>
+<head>
+<title>Website Developer</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#f4f7fb;
+    color:#333;
+}
+
+nav{
+    background:#0b1f3a;
+    padding:18px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 20px;
+    font-size:18px;
+}
+
+nav a:hover{
+    color:#00c3ff;
+}
+
+.hero{
+    text-align:center;
+    padding:70px 20px;
+    background:white;
+}
+
+.hero h1{
+    font-size:45px;
+    color:#0b1f3a;
+}
+
+.hero p{
+    font-size:20px;
+    color:#555;
+}
+
+button{
+    background:#007bff;
+    color:white;
+    border:none;
+    padding:14px 30px;
+    border-radius:8px;
+    font-size:17px;
+}
+
+.services{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    padding:40px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    width:250px;
+    text-align:center;
+    border-radius:15px;
+    box-shadow:0 5px 15px #ccc;
+}
+
+footer{
+    background:#0b1f3a;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+</style>
+
+</head>
+
+<body>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="services.html">Services</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+
+<section class="hero">
+
+<h1>Website Developer</h1>
+
+<p>I create modern, fast and professional websites for businesses.</p>
+
+<button onclick="showForm()">Hire Me</button>
+
+</section>
+
+<section class="services">
+
+<div class="card">
+<h2>Web Design</h2>
+<p>Beautiful and responsive website designs.</p>
+</div>
+
+
+<div class="card">
+<h2>Development</h2>
+<p>Modern HTML, CSS and JavaScript websites.</p>
+</div>
+
+<div id="hireForm" style="display:none;">
+
+<h2>Hire Me</h2>
+
+<form name="hire-form" method="POST" data-netlify="true" action="success.html">
+
+<input type="hidden" name="form-name" value="hire-form">
+
+<input type="text" name="name" placeholder="Your Name">
+
+<input type="email" name="email" placeholder="Your Email">
+
+<textarea name="message" placeholder="Your Project Details"></textarea>
+
+<button type="submit">Send</button>
+
+</form>
+
+</div>
+
+<div class="card">
+<h2>Support</h2>
+<p>Website updates and improvements.</p>
+</div>
+
+</section>
+
+
+<footer>
+<p>© 2026 Website Developer | All Rights Reserved</p>
+</footer>
+
+<script>
+function showForm(){
+document.getElementById("hireForm").style.display="block";
+}
+</script>
+
+</body>
+</html>
